@@ -1,0 +1,43 @@
+{
+    "id": "claude-cream@lihatoo",
+    "name": "Claude Cream",
+    "description": "Warm paper, serif headings and open tables for long-form reading in text notes and Markdown previews.",
+    "author": "Lihatoo",
+    "homepage": "https://github.com/Trilium-Community/trilium-scripts/tree/main/addons/claude-cream@lihatoo",
+    "license": "MIT",
+    "latestVersion": "1.0.0",
+    "type": "theme",
+    "readme": "README.md",
+    "changelog": "CHANGELOG.md",
+    "manifestSourceUrl": "https://trilium-community.github.io/trilium-scripts/claude-cream@lihatoo/_tam_manifest_.json",
+    "manifest": {
+        "notes": [
+            {
+                "id": "stylesheet",
+                "title": "Claude Cream",
+                "type": "code",
+                "mime": "text/css",
+                "sourceUrl": "theme.css"
+            }
+        ],
+        "children": [
+            {
+                "parent": "root",
+                "child": "stylesheet"
+            }
+        ],
+        "relations": [],
+        "labels": [
+            {
+                "note": "stylesheet",
+                "name": "appThemeBase",
+                "value": "next-light"
+            },
+            {
+                "note": "stylesheet",
+                "name": "appTheme",
+                "value": "Claude Cream"
+            }
+        ]
+    }
+}

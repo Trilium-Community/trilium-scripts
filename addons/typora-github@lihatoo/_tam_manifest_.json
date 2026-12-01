@@ -1,0 +1,43 @@
+{
+    "id": "typora-github@lihatoo",
+    "name": "Typora GitHub",
+    "description": "A light technical-writing theme with ruled headings, grid tables, alternating rows and compact code blocks.",
+    "author": "Lihatoo",
+    "homepage": "https://github.com/Trilium-Community/trilium-scripts/tree/main/addons/typora-github@lihatoo",
+    "license": "MIT",
+    "latestVersion": "1.0.0",
+    "type": "theme",
+    "readme": "README.md",
+    "changelog": "CHANGELOG.md",
+    "manifestSourceUrl": "https://trilium-community.github.io/trilium-scripts/typora-github@lihatoo/_tam_manifest_.json",
+    "manifest": {
+        "notes": [
+            {
+                "id": "stylesheet",
+                "title": "Typora GitHub",
+                "type": "code",
+                "mime": "text/css",
+                "sourceUrl": "theme.css"
+            }
+        ],
+        "children": [
+            {
+                "parent": "root",
+                "child": "stylesheet"
+            }
+        ],
+        "relations": [],
+        "labels": [
+            {
+                "note": "stylesheet",
+                "name": "appThemeBase",
+                "value": "next-light"
+            },
+            {
+                "note": "stylesheet",
+                "name": "appTheme",
+                "value": "Typora GitHub"
+            }
+        ]
+    }
+}
